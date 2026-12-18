@@ -7,7 +7,7 @@ A browser-based guitar chord explorer for **DADFAC** (D2–A2–D3–F3–A3–C
 Open `index.html` in a modern browser. No installation, account, microphone, backend, external scripts, fonts, or API keys are needed.
 
 - **Chord library:** all 12 chromatic roots, 29 chord types, and up to eight alternative shapes per chord and tuning. Choose sharps or flats for simplified pitch naming.
-- **Name this shape:** enter mute/open/fret 1–24 for each string. See the sounding notes, exact chord interpretations, inversions, and clearly labeled omitted-tone interpretations.
+- **Chord finder:** enter mute/open/fret 1–24 for each string. See the sounding notes, exact chord interpretations, inversions, and clearly labeled omitted-tone interpretations.
 - **Matching scales:** 18 scale families in 12 roots. Every returned scale contains every played pitch class. Choose a scale to see it on the fretboard.
 - **Tuning switch:** the library regenerates shapes for the chosen chord; the finder preserves your finger positions and recalculates their sound.
 - **Play shape:** synthesized pitch preview, activated only by clicking the button.
