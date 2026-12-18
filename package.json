@@ -1,0 +1,1 @@
+{"name":"fret-atlas","version":"1.0.0","private":true,"description":"Guitar chord explorer for DADFAC and standard tuning","scripts":{"build":"node build.js","test":"node --test theory.test.js","dev":"node dev-server.js"}}
